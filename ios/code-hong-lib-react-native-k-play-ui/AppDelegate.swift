@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window = UIWindow(frame: UIScreen.main.bounds)
 
     factory.startReactNative(
-      withModuleName: "codehonglibReactNativeUI",
+      withModuleName: "code-hong-lib-react-native-k-play-ui",
       in: window,
       launchOptions: launchOptions
     )

@@ -1,4 +1,4 @@
-package com.codehonglibreactnativeui
+package com.codehonglibreatnativekplayui
 
 import android.app.Application
 import com.facebook.react.PackageList

@@ -2,7 +2,7 @@
 <Workspace
    version = "1.0">
    <FileRef
-      location = "group:codehonglibReactNativeUI.xcodeproj">
+      location = "group:code-hong-lib-react-native-k-play-ui.xcodeproj">
    </FileRef>
    <FileRef
       location = "group:Pods/Pods.xcodeproj">

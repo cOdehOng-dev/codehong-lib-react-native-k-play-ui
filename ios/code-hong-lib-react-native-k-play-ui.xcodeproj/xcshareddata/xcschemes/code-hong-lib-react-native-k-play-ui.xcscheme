@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "codehonglibReactNativeUI.app"
-               BlueprintName = "codehonglibReactNativeUI"
-               ReferencedContainer = "container:codehonglibReactNativeUI.xcodeproj">
+               BuildableName = "code-hong-lib-react-native-k-play-ui.app"
+               BlueprintName = "code-hong-lib-react-native-k-play-ui"
+               ReferencedContainer = "container:code-hong-lib-react-native-k-play-ui.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "codehonglibReactNativeUITests.xctest"
-               BlueprintName = "codehonglibReactNativeUITests"
-               ReferencedContainer = "container:codehonglibReactNativeUI.xcodeproj">
+               BuildableName = "code-hong-lib-react-native-k-play-uiTests.xctest"
+               BlueprintName = "code-hong-lib-react-native-k-play-uiTests"
+               ReferencedContainer = "container:code-hong-lib-react-native-k-play-ui.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "codehonglibReactNativeUI.app"
-            BlueprintName = "codehonglibReactNativeUI"
-            ReferencedContainer = "container:codehonglibReactNativeUI.xcodeproj">
+            BuildableName = "code-hong-lib-react-native-k-play-ui.app"
+            BlueprintName = "code-hong-lib-react-native-k-play-ui"
+            ReferencedContainer = "container:code-hong-lib-react-native-k-play-ui.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "codehonglibReactNativeUI.app"
-            BlueprintName = "codehonglibReactNativeUI"
-            ReferencedContainer = "container:codehonglibReactNativeUI.xcodeproj">
+            BuildableName = "code-hong-lib-react-native-k-play-ui.app"
+            BlueprintName = "code-hong-lib-react-native-k-play-ui"
+            ReferencedContainer = "container:code-hong-lib-react-native-k-play-ui.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
